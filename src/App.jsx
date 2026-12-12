@@ -367,6 +367,7 @@ function App() {
           </div>
         )}
         <span>{g.footerLegal}</span>
+        <span>Un producto de <a href="https://alsema.world" target="_blank" rel="noopener noreferrer">ALSEMA</a> · Derechos registrados <a href="https://alsema.world" target="_blank" rel="noopener noreferrer">alsema.world</a> · <a href="mailto:hola@alsema.world?subject=%5Bclustersave.online%5D%20Contacto" target="_blank" rel="noopener noreferrer">hola@alsema.world</a></span>
       </footer>
 
     </main>
